@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Bistro Bliss</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header sticky-top">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <img src="images/Leonardo_Phoenix_10_A_stylized_restaurant_logo_featuring_a_com_0.jpg" alt="Bistro Bliss" height="40">
+                    <span>Bistro Bliss</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+                        <li class="nav-item"><a class="nav-link" href="book.html">Book</a></li>
+                        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                    </ul>
+                    <div class="d-flex align-items-center ms-lg-4">
+                        <a href="book.html" class="btn btn-primary">Reserve</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="section-shell section-alt">
+        <div class="container text-center reveal">
+            <span class="section-eyebrow">Connect</span>
+            <h1 class="display-4 fw-bold">Contact Us</h1>
+        </div>
+    </section>
+
+    <!-- Contact Form & Info -->
+    <section class="section-shell">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-6 reveal">
+                    <div class="reservation-form-card shadow-lg">
+                        <h2 class="mb-4">Get In Touch</h2>
+                        <form id="contactForm">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="name" class="form-label small text-muted">Full Name</label>
+                                    <input type="text" class="form-control" id="name" placeholder="Your Name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="email" class="form-label small text-muted">Email</label>
+                                    <input type="email" class="form-control" id="email" placeholder="Your Email" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="phone" class="form-label small text-muted">Phone</label>
+                                    <input type="tel" class="form-control" id="phone" placeholder="Your Phone">
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="subject" class="form-label small text-muted">Subject</label>
+                                    <select class="form-select" id="subject" required>
+                                        <option value="" selected disabled>Select</option>
+                                        <option value="general">General Inquiry</option>
+                                        <option value="reservation">Reservation Question</option>
+                                        <option value="feedback">Feedback</option>
+                                        <option value="private">Private Event</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label for="message" class="form-label small text-muted">Message</label>
+                                    <textarea class="form-control" id="message" rows="5" placeholder="Your Message" required></textarea>
+                                </div>
+                                <div class="col-12 mt-4">
+                                    <button type="submit" class="btn btn-primary w-100 py-3">Send Message</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                <div class="col-lg-6 reveal">
+                    <div class="ps-lg-4">
+                        <h2 class="mb-4">Contact Information</h2>
+                        <p class="mb-4">We'd love to hear from you! Whether you have a question about our menu, want to make a reservation, or are interested in hosting a private event, our team is here to help.</p>
+                        
+                        <div class="contact-details mt-5">
+                            <div class="mb-4 d-flex gap-3">
+                                <i class="fa-solid fa-location-dot text-gold fs-4"></i>
+                                <div>
+                                    <h6 class="mb-1">Our Location</h6>
+                                    <p class="small text-muted">123 Restaurant Lane, Food City, FC 12345</p>
+                                </div>
+                            </div>
+                            <div class="mb-4 d-flex gap-3">
+                                <i class="fa-solid fa-phone text-gold fs-4"></i>
+                                <div>
+                                    <h6 class="mb-1">Phone Number</h6>
+                                    <p class="small text-muted">(123) 456-7890</p>
+                                </div>
+                            </div>
+                            <div class="mb-4 d-flex gap-3">
+                                <i class="fa-solid fa-envelope text-gold fs-4"></i>
+                                <div>
+                                    <h6 class="mb-1">Email Address</h6>
+                                    <p class="small text-muted">info@bistrobliss.com</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map -->
+    <section class="section-shell section-alt">
+        <div class="container">
+            <div class="map-container rounded-4 overflow-hidden border border-secondary shadow-lg">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.2219901290355!2d-74.00369368400567!3d40.71312937933185!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a23e28c1191%3A0x49f75d3281df052a!2s150%20Park%20Row%2C%20New%20York%2C%20NY%2010007%2C%20USA!5e0!3m2!1sen!2sus!4v1677116641415!5m2!1sen!2sus" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section-shell">
+        <div class="container">
+            <div class="row text-center mb-5 reveal">
+                <div class="col-lg-8 mx-auto">
+                    <span class="section-eyebrow">FAQ</span>
+                    <h2 class="mb-3">Frequently Asked Questions</h2>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8 reveal">
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item mb-3 border-secondary bg-soft overflow-hidden">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button bg-soft text-white" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                                    Do I need a reservation?
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body small text-muted">
+                                    While walk-ins are welcome, we highly recommend making a reservation, especially for dinner service and weekends.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item mb-3 border-secondary bg-soft overflow-hidden">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed bg-soft text-white" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                                    Do you accommodate dietary restrictions?
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body small text-muted">
+                                    Yes, we are happy to accommodate various dietary restrictions. Our menu includes vegetarian, vegan, and gluten-free options.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4 reveal">
+                <div class="col-lg-3 col-md-6">
+                    <img src="images/Leonardo_Phoenix_10_A_stylized_restaurant_logo_featuring_a_com_0.jpg" alt="Bistro Bliss" height="40" class="mb-4">
+                    <p class="small">Delicious food for every mood, crafted with love and served with care.</p>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="mb-4 text-gold">Opening Hours</h6>
+                    <ul class="list-unstyled small text-muted">
+                        <li class="mb-2">Mon - Fri: 7:00 AM - 11:00 PM</li>
+                        <li class="mb-2">Sat: 8:00 AM - 11:00 PM</li>
+                        <li>Sun: 8:00 AM - 10:00 PM</li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="mb-4 text-gold">Contact Us</h6>
+                    <ul class="list-unstyled small text-muted">
+                        <li class="mb-2">123 Restaurant Lane, Food City</li>
+                        <li class="mb-2">(123) 456-7890</li>
+                        <li>info@bistrobliss.com</li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="mb-4 text-gold">Newsletter</h6>
+                    <form>
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Email">
+                            <button class="btn btn-primary" type="button">Join</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span class="current-year">2023</span> Bistro Bliss. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
